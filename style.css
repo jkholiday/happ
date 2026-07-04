@@ -1,0 +1,188 @@
+/* ===========================================================
+   De Mooiste Reis — blauw & lila, rustig en boekachtig
+   =========================================================== */
+:root{
+  --bg:#0D1630;
+  --bg2:#121D3E;
+  --card:#1A2750;
+  --card2:#22305E;
+  --lijn:#2E3C6E;
+  --tekst:#EDEBFA;
+  --zacht:#A9A3D6;
+  --lila:#C9A9F5;
+  --lila2:#B79CFF;
+  --blauw:#6FA8FF;
+  --groen:#8FE3C7;
+  --fout:#F58FA8;
+  --goud:#F5D98F;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{
+  background:var(--bg);
+  color:var(--tekst);
+  font-family:'Nunito Sans',sans-serif;
+  overscroll-behavior:none;
+}
+.app-shell{max-width:520px;margin:0 auto;height:100dvh;display:flex;flex-direction:column;position:relative}
+.screen{display:none;flex-direction:column;height:100%}
+.screen.active{display:flex}
+.scroll-area{flex:1;overflow-y:auto;padding:20px 18px 0;position:relative}
+.bottom-space{height:96px}
+.hidden{display:none!important}
+
+h1,h2,.film-title{font-family:'Playfair Display',serif}
+
+/* ---------- koppen ---------- */
+.home-head{margin:10px 2px 18px}
+.home-head.small{margin-bottom:14px}
+.home-kicker{font-size:12px;letter-spacing:2.5px;color:var(--lila);font-weight:700}
+.home-head h1{font-size:34px;font-weight:700;line-height:1.1;margin:4px 0 2px}
+.home-head.small h1{font-size:27px}
+.home-date{color:var(--zacht);font-size:14px}
+
+/* ---------- kaarten ---------- */
+.card{
+  background:var(--card);
+  border:1px solid var(--lijn);
+  border-radius:18px;
+  padding:16px;
+  margin-bottom:14px;
+}
+.card-head{display:flex;align-items:center;gap:12px}
+.card-head>div{display:flex;flex-direction:column;flex:1}
+.card-kicker{font-size:10.5px;letter-spacing:2px;font-weight:700;color:var(--blauw)}
+.card-kicker.lila{color:var(--lila)}
+.card-kicker.blauw{color:var(--blauw)}
+.card-kicker.groen{color:var(--groen)}
+.card-who{font-weight:700;font-size:15px}
+.teaser{font-style:italic;color:var(--zacht);margin:12px 2px;line-height:1.5}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap}
+
+.film-title{font-size:23px;font-weight:700;margin:6px 0 8px;line-height:1.15}
+.film-body{color:var(--tekst);line-height:1.55;font-size:15px}
+.loc-box{
+  margin-top:12px;background:var(--bg2);border:1px dashed var(--lila);
+  border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.55;color:var(--zacht);
+}
+.loc-box b{color:var(--lila)}
+.toen-body{margin-top:8px;line-height:1.55;font-size:15px}
+
+.mini-card{cursor:pointer}
+.mini-title{font-weight:700;font-size:15px}
+.mini-arrow{color:var(--lila);font-size:20px}
+
+/* ---------- knoppen ---------- */
+.pill-btn{
+  background:var(--lila2);color:#1B123A;border:none;border-radius:999px;
+  padding:10px 18px;font-family:'Nunito Sans';font-weight:700;font-size:14px;cursor:pointer;
+}
+.pill-btn.ghost{background:transparent;color:var(--lila);border:1.5px solid var(--lila)}
+.pill-btn.ghost.speaking{background:var(--lila);color:#1B123A}
+.cta{
+  display:block;width:100%;background:linear-gradient(100deg,var(--blauw),var(--lila2));
+  color:#101430;border:none;border-radius:16px;padding:16px;margin:6px 0 16px;
+  font-family:'Nunito Sans';font-weight:800;font-size:16px;letter-spacing:1.5px;cursor:pointer;
+}
+.cta.done{background:var(--card2);color:var(--groen)}
+.cta:disabled{opacity:.5}
+.link-btn{background:none;border:none;color:var(--lila);font-size:14px;cursor:pointer;font-family:'Nunito Sans'}
+
+/* ---------- topbar & leeskaart ---------- */
+.topbar{display:flex;align-items:center;gap:10px;padding:14px 16px 8px}
+.back-btn{background:var(--card);color:var(--tekst);border:1px solid var(--lijn);border-radius:12px;width:42px;height:38px;font-size:17px;cursor:pointer}
+.crumb{flex:1;color:var(--zacht);font-size:13.5px;letter-spacing:.5px}
+.lees-kaart{
+  background:#F7F4FF;color:#2A2350;border-radius:18px;padding:22px 20px;margin-bottom:16px;
+  font-size:16.5px;line-height:1.65;
+}
+.lees-kaart p{margin-bottom:14px}
+.lees-kaart p:last-child{margin-bottom:0}
+.lees-kaart .kop{font-family:'Playfair Display',serif;font-weight:700;font-size:19px;margin:18px 0 6px;color:#5B3FA8}
+.lees-kaart .kop:first-child{margin-top:0}
+
+/* ---------- quiz ---------- */
+.q-card{background:var(--card);border:1px solid var(--lijn);border-radius:18px;padding:18px;margin-bottom:14px}
+.q-card.ster{border:1.5px solid var(--goud);background:linear-gradient(160deg,#241E4A,#1A2750)}
+.q-num{font-size:11px;letter-spacing:2px;color:var(--zacht);font-weight:700}
+.q-ster-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.q-ster-head svg{fill:var(--goud)}
+.q-ster-head span{font-size:11px;letter-spacing:2px;color:var(--goud);font-weight:700}
+.q-vraag{font-size:16.5px;font-weight:700;line-height:1.45;margin:8px 0 14px}
+.q-opts{display:flex;flex-direction:column;gap:9px}
+.q-opt{
+  background:var(--bg2);border:1.5px solid var(--lijn);border-radius:12px;
+  padding:12px 14px;font-size:14.5px;line-height:1.4;cursor:pointer;color:var(--tekst);
+  text-align:left;font-family:'Nunito Sans';
+}
+.q-opt.goed{border-color:var(--groen);background:#183A33;color:var(--groen);font-weight:700}
+.q-opt.fout{border-color:var(--fout);background:#3A1F2C;color:var(--fout)}
+.q-opt:disabled{cursor:default;opacity:.92}
+.q-uitleg{
+  margin-top:12px;background:var(--bg2);border-left:3px solid var(--lila);
+  border-radius:0 10px 10px 0;padding:10px 12px;font-size:14px;line-height:1.55;color:var(--zacht);
+}
+.quiz-eind{background:linear-gradient(160deg,#1E2C58,#241E4A);border:1px solid var(--lila);border-radius:18px;padding:20px;text-align:center;margin-bottom:14px}
+.quiz-eind h2{font-size:24px;margin-bottom:6px}
+.quiz-eind p{color:var(--zacht);line-height:1.55;font-size:14.5px}
+.quiz-eind .punten{font-size:34px;font-family:'Playfair Display',serif;color:var(--lila);margin:8px 0}
+
+/* ---------- pilates ---------- */
+.coach-card{background:#14283F;border-color:#1F3E52}
+.stappen{padding-left:20px;display:flex;flex-direction:column;gap:10px}
+.stappen li{line-height:1.55;font-size:15px}
+.trein-note{margin-top:14px;color:var(--groen);font-size:13.5px;font-weight:700}
+.streak-note{text-align:center;color:var(--zacht);font-size:13.5px;margin-bottom:16px}
+
+/* ---------- album ---------- */
+.album-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px}
+.album-cel{
+  aspect-ratio:1;background:var(--card);border:1px solid var(--lijn);border-radius:14px;
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;cursor:pointer;
+}
+.album-cel span{font-size:10px;color:var(--zacht)}
+.album-cel.leeg svg{opacity:.15}
+.sterren-rij{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.ster-cel{width:44px;height:44px;border-radius:12px;background:var(--card);border:1px solid var(--lijn);display:flex;align-items:center;justify-content:center}
+.ster-cel svg{fill:#3A4674}
+.ster-cel.behaald svg{fill:var(--goud)}
+.score-card{text-align:center}
+.score-groot{font-family:'Playfair Display',serif;font-size:30px;color:var(--lila);margin:6px 0 2px}
+.score-sub{color:var(--zacht);font-size:13.5px;line-height:1.5}
+
+/* ---------- route ---------- */
+.route-item{
+  display:flex;align-items:center;gap:12px;background:var(--card);
+  border:1px solid var(--lijn);border-radius:14px;padding:13px 14px;margin-bottom:9px;cursor:pointer;
+}
+.route-item.actief{border-color:var(--lila);background:var(--card2)}
+.route-item.toekomst{opacity:.45}
+.route-dag{width:40px;height:40px;border-radius:11px;background:var(--bg2);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--lila);flex-shrink:0}
+.route-info{flex:1;display:flex;flex-direction:column}
+.route-plaats{font-weight:700;font-size:15px}
+.route-datum{color:var(--zacht);font-size:12.5px}
+.route-vinkjes{font-size:13px;letter-spacing:2px}
+
+/* ---------- vlinder ---------- */
+.vlinder-spot{position:absolute;cursor:pointer;z-index:5;animation:fladder 5s ease-in-out infinite;opacity:.85}
+.vlinder-spot.gevonden{display:none}
+@keyframes fladder{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-7px) rotate(7deg)}}
+
+/* ---------- modals ---------- */
+.modal{position:fixed;inset:0;background:rgba(8,12,28,.78);display:flex;align-items:center;justify-content:center;z-index:50;padding:26px}
+.modal-card{
+  background:var(--card2);border:1px solid var(--lila);border-radius:20px;
+  padding:24px 22px;max-width:400px;width:100%;text-align:center;max-height:80dvh;overflow-y:auto;
+}
+.modal-card p{margin:12px 0 16px;line-height:1.6;font-size:15px}
+.modal-card h2{font-size:22px;margin-bottom:4px}
+
+/* ---------- navigatie ---------- */
+.appnav{
+  display:flex;justify-content:space-around;align-items:center;
+  background:rgba(13,22,48,.96);border-top:1px solid var(--lijn);
+  padding:8px 4px calc(10px + env(safe-area-inset-bottom));
+  position:absolute;bottom:0;left:0;right:0;backdrop-filter:blur(8px);
+}
+.navtab{background:none;border:none;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;padding:4px 8px}
+.navtab span{font-size:10.5px;font-weight:700;font-family:'Nunito Sans'}
